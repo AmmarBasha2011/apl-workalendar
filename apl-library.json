@@ -3,7 +3,7 @@
  "package": "workalendar",
  "version": "1.0.0",
  "title": "مكتبة workalendar للغة APL",
- "description": "مكتبة workalendar للغة APL. كلمات عربية للغة APL تلف حزمة workalendar.",
+ "description": "حساب أيام العمل والعطلات عالميًا بأسماء عربية: الدول والتقويم.",
  "entry": "workalendar_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
